@@ -66,9 +66,15 @@ bottom of this page.
 
 ![OFAC dashboard](images/ofac_crypto_dashboard.png)
 
-Every cryptocurrency address on the US Treasury SDN list — **1,979 active
-addresses across 19 chains** — with the designated entity and sanctions
-programme behind each.
+Every cryptocurrency address on the US Treasury SDN list — **1,065 distinct
+addresses (1,082 listings) across 20 currency codes**, as published 16 December
+2026 — with the designated entity and sanctions programme behind each.
+
+**Corrected 17 December 2026.** Releases up to v2026.09.10 counted the list
+twice, once from Treasury's file and once from the independent mirror below that
+we use only as a cross-check, and reported 1,979 addresses across 19 chains. The
+workbook now counts Treasury's list alone; the mirror stays in the reconciliation
+tab.
 
 The part worth your time is the reconciliation tab. We parse Treasury's
 `SDN.XML` directly *and* ingest the independent
